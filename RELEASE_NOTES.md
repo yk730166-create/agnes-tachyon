@@ -1,4 +1,58 @@
-# Agnes Tachyon AI Companion 6.7.6
+# Release notes
+
+[Download Agnes for Windows](https://github.com/yk730166-create/agnes-tachyon/releases/latest/download/AgnesTachyonSetup.exe) · [All installers](https://github.com/yk730166-create/agnes-tachyon/releases) · [Setup and help](README.md)
+
+If you're updating from an older build, you can go straight to the latest one. The notes here describe each version **when it shipped**, so older voice models, limits and setup steps may have changed.
+
+## 7.0.0 · Room for three
+
+[Windows installer](https://github.com/yk730166-create/agnes-tachyon/releases/download/v7.0.0/AgnesTachyonSetup.exe) · [Field guide](https://yk730166-create.github.io/agnes-tachyon/) · [Original 6.x guide](https://yk730166-create.github.io/agnes-tachyon/guide-6.html)
+
+Agnes has company now. I rebuilt the Windows app in Rust, and you can invite Miku and Rin onto your desktop. If you prefer just Agnes, leave the other two unchecked.
+
+| Open | Try this |
+| :--- | :--- |
+| Characters | Settle all three on the taskbar. Adjust how often they move or start something together. |
+| Conversation | Middle-click a character for a little chat window. Hold your talk button to speak. |
+| Studio | Ask for a fresh drawing. Try “faster”, “finish it now” or “color it”. Save the PNG yourself. |
+| Notebook | Read or remove the notes you want your companion to remember. |
+| Awareness | Approve individual games. Preview a window before sharing it. Automatic game picture reviews are a separate choice. |
+
+**Upgrading:** Quit 6.x first. I left that install alone so you can go back. Import previous settings on the welcome screen and save the ones you want. Bring keys over one at a time. Voice and screen access start off.
+
+**Music credits:** The dance clips use excerpts of [FREELY TOMORROW](https://commons.wikimedia.org/wiki/File:Freely_Tomorrow.ogg) by Mitchie M and [Hyouri Ittai](https://www.youtube.com/watch?v=0dMIsWoWNKc) by THREEE. Trimmed, faded and synced to the dances under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Full credits are in the installer.
+
+## Find a change
+
+| Version | Start here |
+| :--- | :--- |
+| [6.7.6](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.6) | A calmer desktop, the drawing workbench, and fixes for local AI. |
+| [6.7.3](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.3) | Quicker replies and what happens when you interrupt. |
+| [6.7.2](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.2) | Getting Agnes running again after a QtCore startup error. |
+| [6.6.16](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.16) | Middle-click chat and music detection. |
+| [6.6.12](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.12) | Help with a draft or an error on your screen. |
+| [6.5.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.0) | The switch to Fish Audio. |
+
+<details>
+<summary>Browse older installers by version</summary>
+
+**6.7** &nbsp; [6.7.6](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.6) · [6.7.5](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.5) · [6.7.4](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.4) · [6.7.3](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.3) · [6.7.2](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.2) · [6.7.1](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.1) · [6.7.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.7.0)
+
+**6.6** &nbsp; [6.6.18](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.18) · [6.6.17](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.17) · [6.6.16](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.16) · [6.6.15](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.15) · [6.6.14](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.14) · [6.6.13](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.13) · [6.6.12](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.12) · [6.6.11](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.11) · [6.6.10](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.10) · [6.6.6](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.6) · [6.6.5](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.5) · [6.6.4](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.4) · [6.6.3](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.3) · [6.6.2](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.2) · [6.6.1](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.1) · [6.6.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.6.0)
+
+**6.5** &nbsp; [6.5.6](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.6) · [6.5.5](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.5) · [6.5.4](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.4) · [6.5.3](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.3) · [6.5.2](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.2) · [6.5.1](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.1) · [6.5.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.5.0)
+
+**6.4** &nbsp; [6.4.1](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.4.1) · [6.4.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.4.0)
+
+**6.3** &nbsp; [6.3.9](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.9) · [6.3.8](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.8) · [6.3.7](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.7) · [6.3.6](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.6) · [6.3.5](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.5) · [6.3.4](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.4) · [6.3.3](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.3) · [6.3.2](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.2) · [6.3.1](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.1) · [6.3.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.3.0)
+
+**6.2** &nbsp; [6.2.1](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.2.1) · [6.2.0](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.2.0)
+
+**6.1** &nbsp; [6.1.2](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v6.1.2)
+
+</details>
+
+---
 
 ## 6.7.6 — A calmer companion and a real workbench
 
