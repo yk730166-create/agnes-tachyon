@@ -1,8 +1,23 @@
 # Release notes
 
-[Download Agnes for Windows](https://github.com/yk730166-create/agnes-tachyon/releases/latest/download/AgnesTachyonSetup.exe) · [All installers](https://github.com/yk730166-create/agnes-tachyon/releases) · [Setup and help](README.md)
+[Download MRA for Windows](https://github.com/yk730166-create/agnes-tachyon/releases/latest/download/AgnesTachyonSetup.exe) · [All installers](https://github.com/yk730166-create/agnes-tachyon/releases) · [Setup and help](README.md)
 
 If you're updating from an older build, you can go straight to the latest one. The notes here describe each version **when it shipped**, so older voice models, limits and setup steps may have changed.
+
+## 7.1.0 · Follow along
+
+[Required Windows update](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.0) · [Field guide](https://yk730166-create.github.io/agnes-tachyon/)
+
+Three characters deserved a name that included everybody. It's **MRA** now, for Miku, Rin and Agnes. The installer still says **AgnesTachyonSetup.exe** so older copies can find it. You can keep your existing settings.
+
+| You wanted | What changed |
+| --- | --- |
+| Follow my mouse | Click once to follow, again to stop. Drag to place a character without starting follow. |
+| Let the dance finish | Passing the pointer over a character won't interrupt a dance. Dense beats also take less work to process. |
+| Choose which games count | Keep a short list of games, or allow all recognized games except ones you name. Screen access is still separate. |
+| A calmer guide | Pause the preview, keep sound off or send feedback and bug reports straight from the guide. |
+
+The new update window comes with this build. If you're installing it from 7.0.0, you'll still see the old prompt one last time.
 
 ## 7.0.0 · Room for three
 

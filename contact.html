@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#faf7ef">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>MRA · Contact</title>
+<meta name="description" content="Meet Agnes, Miku and Rin. Download the Windows app, bring over older settings and try your first conversation.">
+<link rel="icon" href="guide_media/agnes/agnes-icon.webp">
+<link rel="stylesheet" href="mra.css"></head><body><header><a class="brand row" href="./"><img src="guide_media/agnes/agnes-icon.webp" width="42" height="42" alt="">MRA</a><a href="./#support">Field guide</a></header>
+<main><section class="spread">
+<div><span class="tag">Miku · Rin · Agnes</span><h1 id="heading">Write to me.</h1><p id="help"></p><p class="note">This goes to the developer’s private inbox via Google. No sign-in or public issue. Only the details you enter, report type and guide version are sent.</p><p class="note">Don’t include passwords, API keys, private chats or file paths.</p></div>
+<form id="letter" novalidate>
+<fieldset><legend>What’s this about?</legend><div class="row"><label><input type="radio" name="kind" value="feedback" checked> Feedback</label><label><input type="radio" name="kind" value="bug"> Bug report</label></div>
+<label for="message"><b id="subject">Your message</b></label>
+<textarea name="message" rows="8" id="message" minlength="3" maxlength="6000" required aria-describedby="counter result" autocomplete="off"></textarea>
+<div class="note" id="counter">0 / 6,000</div>
+<label for="contact">Reply email <span class="note">· optional</span></label>
+<input type="email" name="contact" id="contact" autocomplete="email" spellcheck="false" maxlength="160" placeholder="you@example.com">
+<input id="website" name="website" hidden tabindex="-1" autocomplete="off">
+<div class="actions"><button class="cta" type="submit" id="send">Send feedback</button></div></fieldset>
+<p role="status" id="result" tabindex="-1"></p><a id="fallback" hidden>Try the original form</a>
+</form></section></main>
+<script src="contact.js"></script></body></html>

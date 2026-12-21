@@ -1,17 +1,17 @@
 <div align="center">
   <img src="guide_media/agnes/agnes-icon.webp" width="88" height="88" alt="Agnes Tachyon">
-  <h1>Agnes Tachyon</h1>
-  <p>Your lab partner on Windows.</p>
+  <h1>MRA</h1>
+  <p>Miku, Rin and Agnes on your Windows desktop.</p>
   <p>
     <strong><a href="https://github.com/yk730166-create/agnes-tachyon/releases/latest/download/AgnesTachyonSetup.exe">Download for Windows</a></strong>
-    &nbsp; · &nbsp; <a href="https://yk730166-create.github.io/agnes-tachyon/">Setup Lab</a>
+    &nbsp; · &nbsp; <a href="https://yk730166-create.github.io/agnes-tachyon/">Field guide</a>
     &nbsp; · &nbsp; <a href="RELEASE_NOTES.md">What changed</a>
   </p>
 </div>
 
 I wanted Agnes to hang out on my desktop while I played. Now she can watch a game with me, help me figure out an error, or sit on a cardboard box and draw a cat. If you just installed her, start with the cat.
 
-**[7.0.0 · Room for three](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.0.0)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
+**[7.1.0 · Follow along](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.0)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
 
 ## First five minutes
 
@@ -25,11 +25,12 @@ I wanted Agnes to hang out on my desktop while I played. Now she can watch a gam
 
 | Try | How it works |
 | :--- | :--- |
+| Follow along | Click a character to follow your cursor. Click again to stop. Drag to move them instead. |
 | A sketch | Ask **“Draw a little cat.”** Watch in **Studio**, say “faster” or “finish it now”, then save a PNG. |
 | A rewrite | Paste the draft and ask **“Can you make this friendlier without making it longer?”** |
 | Voice chat | Pick a talk key in **Voice & sound**. Hold it while speaking and release to send. |
 | A snack | Open **Characters**, pick a companion and choose **Snack**. |
-| Games | Turn on game reactions and set a limit for picture reviews. You can leave screen access off for ordinary chat. |
+| Games | Choose specific games or allow all recognized games with exceptions. Set a limit for picture reviews. You can leave screen access off for ordinary chat. |
 | Music | Enable music reactions. The detector runs on your PC. It doesn't upload your speaker audio. |
 
 <details>
@@ -66,7 +67,7 @@ Read the [privacy guide](https://yk730166-create.github.io/agnes-tachyon/#privac
 
 Start with **Check my setup** or [search the fixes](https://yk730166-create.github.io/agnes-tachyon/#support). If an old copy won't start because of a `QtCore` error, run the latest installer again. You don't need to download a DLL separately.
 
-If you're still stuck, [send me a bug report](https://yk730166-create.github.io/agnes-tachyon/#feedback). No GitHub account needed. Tell me **what you clicked, what you expected, and what happened instead**. The app version and the last error line help too. Leave out keys, private messages and anything personal.
+If you're still stuck, [send me a bug report](https://yk730166-create.github.io/agnes-tachyon/contact.html?kind=bug) or [leave feedback](https://yk730166-create.github.io/agnes-tachyon/contact.html?kind=feedback). No GitHub account needed. Tell me **what you clicked, what you expected, and what happened instead**. The app version and the last error line help too. Leave out keys, private messages and anything personal.
 
 ---
 

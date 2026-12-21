@@ -5,75 +5,25 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#faf7ef">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Agnes Tachyon — Field guide</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>MRA — Field guide</title>
 <meta name="description" content="Meet Agnes, Miku and Rin. Download the Windows app, bring over older settings and try your first conversation.">
 <link rel="icon" href="guide_media/agnes/agnes-icon.webp">
-<style>
-*{box-sizing:border-box}html{--paper:#faf7ef;--ink:#272724;--rust:#994123;--line:#d5cdbc;--dim:#625e54;--accent:#f4bc51;scroll-padding-top:1.5rem}
-body{background:var(--paper);color:var(--ink);font:17px/1.6 'Segoe UI',system-ui,sans-serif;margin:0;overflow-wrap:anywhere}
-main,header,footer{width:min(1140px,90%);margin:auto}
-h1,h2,h3,p{margin:0 0 1rem}h1,h2{font:normal clamp(2.4rem,4.6vw,4.1rem)/1.07 Georgia,serif;letter-spacing:-.046em;text-wrap:balance}
-h1{font-size:clamp(3.1rem,6.7vw,6rem)}em{color:var(--rust);font-weight:400}
-h3{font-size:1.19rem;line-height:1.32}p{max-width:64ch;color:var(--dim)}b,strong{color:var(--ink)}
-a{color:var(--rust);text-underline-offset:.25em}button,a,summary{touch-action:manipulation;cursor:pointer}button,input,select{font:inherit;color:inherit}button,.cta{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;background:transparent;border:1px solid var(--line);border-radius:7px;padding:.55rem 1rem;text-decoration:none;font-size:.95rem;font-weight:600;min-height:44px}
-a:hover,summary:hover{color:var(--rust);text-decoration:underline}
-.cta,button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-button:hover,.cta:hover{background:var(--accent);color:#211e18;border-color:var(--ink);text-decoration:none}
-:focus-visible{outline:3px solid #117775;outline-offset:4px}
-.row,header,nav,.actions,footer{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-header,footer{padding:1.35rem 0;justify-content:space-between}
-header,section{border-bottom:1px solid var(--line)}
-nav{gap:clamp(1rem,2.6vw,2rem)}nav a,.brand{color:inherit;text-decoration:none;font-size:.94rem;font-weight:600}
-.brand{font:700 1.5rem Georgia,serif;letter-spacing:-.04em;gap:.6rem}
-.brand img{border-radius:50%}
-.tag,small{font:600 .77rem/1.5 Consolas,monospace;text-transform:uppercase;letter-spacing:.11em;color:var(--rust)}
-.tag{display:block;margin-bottom:1.4rem}
-section{padding:clamp(3rem,6vw,5.2rem) 0}
-.cover,.spread{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:center;gap:5%}
-.cover{padding-block:clamp(2.5rem,5vw,4.8rem)}
-.intro{font-size:1.16rem;max-width:42ch}
-.actions{margin:1.65rem 0 1rem;gap:.7rem}
-.note,footer{font-size:.91rem;color:var(--dim)}
-.plate{background:radial-gradient(#73583335 .85px,transparent 1px) 0 0/17px 17px,#f0e9da;position:relative;isolation:isolate;border:1px solid #ded3bd;border-radius:6px;overflow:hidden;text-align:center;padding:1rem}
-.plate:before{content:"";position:absolute;inset:11% 17% auto;aspect-ratio:1;border-radius:50%;background:#efb449;box-shadow:0 0 0 9px #f0e9da,0 0 0 10px #b89e72;z-index:-1}
-.plate .row{justify-content:space-between}
-.plate button{font-size:.85rem;border-color:#978a76;padding:.43rem .75rem}
-#stage{margin-bottom:.85rem;border:0;display:grid;width:100%;height:clamp(245px,26vw,332px);padding:0;background:none;position:relative}
-#stage:before{content:"";position:absolute;bottom:3%;left:29%;width:42%;height:6%;border-radius:50%;background:#47321a27;z-index:-1}
-video{width:100%;height:100%;position:absolute;inset:0;object-fit:contain;pointer-events:none}
-.plate .actions{justify-content:center;margin:0;gap:.45rem}
-.spread{grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start;gap:2.5rem}
-.steps label{display:flex;gap:1rem;align-items:start;cursor:pointer;border-top:1px solid var(--line);padding:1.35rem 0;color:var(--dim)}
-.steps strong{display:block;font-size:1.17rem;margin-bottom:.25rem}
-input[type=checkbox]{width:1.32rem;height:1.32rem;margin:.25rem 0 0;accent-color:#28675c;flex-shrink:0}
-progress{width:85%;display:block;height:9px;margin:1.3rem 0 .5rem;accent-color:#28675c}
-details{border-top:1px solid var(--line);padding-block:.95rem}
-summary{font-weight:600}details p{margin:1rem 0 .25rem}
-input[type=search],select{display:block;border:1px solid #999181;background:var(--paper);border-radius:6px;margin:.5rem 0 1rem;padding:.75rem;width:100%;min-width:0}
-audio{width:100%;display:block;margin:1rem 0}
-#answer{font:1.44rem/1.4 Georgia,serif;color:var(--ink);border-left:3px solid var(--accent);padding-left:1rem}
-#feedback{background:var(--ink);padding:clamp(1.4rem,4vw,3.2rem);color:var(--paper);margin:2rem 0 0;border-radius:6px}
-#feedback p{color:#e7decd}#feedback a{color:var(--accent)}#feedback .cta{background:var(--accent);color:var(--ink)}
-.skip{position:fixed;top:-10rem;left:1rem;background:white;padding:.7rem;z-index:3}.skip:focus{top:1rem}
-@media(max-width:800px){.cover,.spread{grid-template-columns:1fr;gap:1.4rem}.plate{max-width:460px;width:100%;margin:auto}nav{width:100%;justify-content:space-between}header{gap:.6rem;padding-block:1rem}.intro{max-width:none}progress{width:100%}.tag{margin-bottom:.8rem}}
-@media(max-width:440px){nav{gap:.5rem}nav a{font-size:.85rem}.plate{padding:.75rem}.plate button{padding:.4rem .6rem}h1{font-size:clamp(2.48rem,11vw,3.1rem)}.tag,small{letter-spacing:.06em}}
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.cta,button{transition:background-color .18s,color .18s,transform .18s}.cta:active,button:active{transform:translateY(2px)}details[open] p{animation:enter .23s ease-out}@keyframes enter{from{opacity:0;transform:translateY(-5px)}}}
-</style>
+<link rel="stylesheet" href="mra.css">
 </head>
 <body>
 <a class="skip" href="#setup">Skip to setup</a>
-<header id="top"><a class="brand row" href="#top"><img src="guide_media/agnes/agnes-icon.webp" width="42" height="42" alt="">Agnes Tachyon</a>
+<header id="top"><a class="brand row" href="#top"><img src="guide_media/agnes/agnes-icon.webp" width="42" height="42" alt="">MRA</a>
 <nav aria-label="Field guide"><a href="#setup">Setup</a><a href="#controls">Controls</a><a href="#ask-agnes">Ask Agnes</a><a href="#support">Help</a></nav></header>
 <main>
 <section class="cover">
-<div><span class="tag">Field guide &nbsp;/&nbsp; Windows · 7.0.0</span>
-<h1>Meet your<br><em>lab partner.</em></h1>
-<p class="intro">Agnes lives on your desktop. Ask her to sketch something, watch a game together, or invite Miku and Rin along.</p>
+<div><span class="tag">Field guide &nbsp;/&nbsp; Windows · 7.1.0</span>
+<h1>Miku, Rin<br>&amp; <em>Agnes.</em></h1>
+<p class="intro">Choose who joins you on Windows. Ask for a sketch, share a game or just let them settle on your taskbar.</p>
 <div class="actions"><a class="cta" href="https://github.com/yk730166-create/agnes-tachyon/releases/latest/download/AgnesTachyonSetup.exe"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Download for Windows</a><a href="#setup">Set up the app ↓</a></div>
 <p class="note">Windows 10 (1809+) or 11 · 64-bit &nbsp; / &nbsp; <a href="guide-6.html">Still using 6.x?</a></p></div>
 <div class="plate"><div class="row"><small id="caption" aria-live="polite">Agnes · At rest</small><button id="motion" type="button">Pause</button></div>
-<button id="stage" type="button" aria-label="Poke Agnes"><video id="sprite" playsinline muted preload="auto" poster="guide_media/agnes/agnes-icon.webp" src="guide_media/agnes/idle.webm" aria-hidden="true"></video></button>
+<button id="stage" type="button" aria-label="Poke Agnes"><video id="sprite" playsinline muted preload="none" poster="guide_media/agnes/agnes-icon.webp" aria-hidden="true"></video><video id="back" hidden muted playsinline preload="auto" aria-hidden="true"></video></button>
 <div class="actions"><button id="power" aria-pressed="false">Wake up</button><button id="dance">Dance</button><button id="sound" aria-pressed="false">Sound off</button></div></div>
 </section>
 <section class="spread" id="setup">
@@ -82,16 +32,16 @@ audio{width:100%;display:block;margin:1rem 0}
 <progress id="meter" max="3" value="0" aria-label="Setup progress"></progress><span id="count" class="note" role="status"></span>
 </div>
 <div class="steps">
-<label><input type="checkbox"><span><strong>Pick your company</strong>Run AgnesTachyonSetup.exe. Open <b>Choose characters</b> and pick Agnes, Miku, Rin, or any combination. You can change this later in Characters.</span></label>
+<label><input type="checkbox"><span><strong>Pick your company</strong>Run AgnesTachyonSetup.exe (the MRA installer). Open <b>Choose characters</b> and pick Agnes, Miku, Rin, or any combination. You can change this later in Characters.</span></label>
 <details><summary>Moving from 6.x?</summary><p>Quit the old copy first. The new installation leaves it intact. Choose <b>Import previous settings</b> on the welcome screen. Review the draft and select <b>Save changes</b>. Each saved key has its own <b>Import key</b> button. Use <b>Notebook</b> for previous notes. Disable the old version’s automatic startup if both open when you sign in.</p></details>
 <label><input type="checkbox"><span><strong>Choose how to chat</strong>Try a few questions or a game offline. For open conversation and drawing, open <b>Intelligence</b>, pick a provider, save its key in the app and run <b>Check my setup</b>. Never paste a key into this site.</span></label>
 <details><summary>Prefer a model on your PC?</summary><p>Start Ollama or LM Studio, load your model and enable its local server. Pick it in Intelligence, confirm the local port, then check your setup and select a chat model.</p></details>
 <label><input type="checkbox"><span><strong>Say hello</strong>Save your changes. Middle-click a character outside a game, type a message and press <b>Enter</b>. Try “Draw a sleepy cat in a teacup.” Middle-click again to put the chat away.</span></label>
 <details><summary>Want to speak instead?</summary><p>In <b>Voice &amp; sound</b>, choose a talk key, microphone and transcription service. Hold the key to record; release to send. For spoken replies, add your own Fish Audio key and turn on <b>Read replies aloud</b>. The free test tier has fair-use limits. Screen answers stay in text.</p></details></div></section>
 <section class="spread" id="controls"><div><span class="tag">02 &nbsp; Shortcuts</span><h2>Beyond chat.</h2></div><div>
-<details open><summary>Move, rest or perform</summary><p>Drag a character to move them. In Characters, try Dance, Snack or Rest. Choose Calm for a quieter desktop. With character shortcuts on and the page active, press Q to feed, T to rest or wake, and 1–4 for emotes.</p></details>
+<details open><summary>Move, rest or perform</summary><p>Click to follow your cursor. Click again to stop. Drag to place a character without starting follow mode. In Characters, try Dance, Snack or Rest. Choose Calm for a quieter desktop. With character shortcuts on and the page active, press Q to feed, T to rest or wake, and 1–4 for emotes.</p></details>
 <details><summary>Direct a sketch</summary><p>Ask for ink or color in your drawing prompt. While the pen moves, try “faster” or “finish it now”. Use <b>Save PNG</b> in Studio to keep a copy.</p></details>
-<details><summary>Invite Agnes into a game</summary><p>Open Awareness, enable <b>Watch approved games</b> and add your game. Seeing the character above a full-screen game is a separate choice in Characters. Some exclusive full-screen games block overlays. Try borderless windowed mode.</p></details>
+<details><summary>Invite Agnes into a game</summary><p>Open Awareness, enable <b>Game reactions</b> and add your game. Or allow all detected games, then exclude any you want to keep private. Seeing the character above a full-screen game is a separate choice in Characters. Some exclusive full-screen games block overlays. Try borderless windowed mode.</p></details>
 <details><summary>Ask about a window</summary><p>Enable <b>One-window questions</b> in Awareness and select an image-capable model. Check the preview before sharing it. To rewrite a message, you can also paste just the words you want edited.</p></details></div></section>
 <section class="spread" id="ask-agnes"><div><span class="tag">03 &nbsp; The voice archive</span><h2>Ask Agnes.</h2><p>36 recorded answers, no account needed. These are the original recordings, so some control names are from 6.x.</p></div>
 <div><label for="questions"><b>Choose a question</b></label><select id="questions"><optgroup label="About Agnes"><option value="identity" data-line="I'm Agnes, your desktop lab companion. I talk, react, help with setup, notice useful things on screen when you allow it, and occasionally grade your decisions with ruthless scientific fairness.">Who are you?</option>
@@ -139,84 +89,7 @@ audio{width:100%;display:block;margin:1rem 0}
 <details><summary>AI or key error</summary><p>Open Intelligence. Check the selected provider and run Check my setup. A rejected key, a quota limit and an offline local server need different fixes.</p></details>
 <details><summary>The game or screen is missing</summary><p>Confirm the active game is approved, and that capture is supported. Windows capture needs Windows 10 1903 or newer and compatible graphics. Switch to a normal window to test.</p></details>
 <details><summary>The update won’t install</summary><p>Quit the old app from the tray and download the installer at the top of this page. A signature or file check failed? Stop and report it instead of bypassing the warning.</p></details><p id="empty" role="status" hidden>No matching fix. Try a shorter word, or send a report below.</p></div></section>
-<section id="feedback"><h2>Tell me what happened.</h2><p>What did you try, and what happened instead? Include the version. Keep keys and private messages out of the report. No GitHub sign-in needed.</p><div class="actions"><a class="cta" href="https://script.google.com/macros/s/AKfycbx_GQp8ksRpW5EaDfavv-XgbrJEBPSC9C9AsTI9rRcfDlyHkCbdT6vbrlTlq9KZM_6saw/exec?kind=bug&amp;surface=setup-guide&amp;version=7.0.0">Report a bug</a><a href="https://script.google.com/macros/s/AKfycbx_GQp8ksRpW5EaDfavv-XgbrJEBPSC9C9AsTI9rRcfDlyHkCbdT6vbrlTlq9KZM_6saw/exec?kind=feedback&amp;surface=setup-guide&amp;version=7.0.0">Share feedback</a></div></section></main>
+<section id="feedback"><h2>Tell me what happened.</h2><p>What did you try, and what happened instead? Include the version. Keep keys and private messages out of the report. No GitHub sign-in needed.</p><div class="actions"><a class="cta" href="contact.html?kind=bug">Report a bug</a><a href="contact.html?kind=feedback">Share feedback</a></div></section></main>
 <footer><span>Unofficial, non-commercial fan app by y4x5lol.</span><div class="row"><a href="https://github.com/yk730166-create/agnes-tachyon">Credits &amp; releases</a><a href="#top">Back to top ↑</a></div></footer>
-<script>
-(() => {
-  const get = id => document.getElementById(id);
-  const read = key => {try {return localStorage.getItem(key)} catch {return null}};
-  const write = (key,value) => {try {localStorage.setItem(key,value)} catch {}};
-  const video=get('sprite'), dance=get('dance'), motion=get('motion'), power=get('power'), sound=get('sound');
-  const pref=matchMedia('(prefers-reduced-motion: reduce)');
-  const core='agnes-setup-core-online-v1', effects='agnes-setup-effects-v1';
-  const song=new Audio(), voice=get('voice'), qs=get('questions');
-  let awake=read(core)!=='offline', stopped=pref.matches||read(effects)==='off', music=false, clip='', alternate=false;
-  song.volume=.3;
-  function show(name){
-    song.pause(); video.pause();
-    clip=name;
-    video.src='guide_media/agnes/'+name+'.webm';
-    video.loop=['sleep','idle','emote1','emote3'].includes(name);
-    video.defaultPlaybackRate=name==='emote1'?.58:name==='emote3'?.68:.72;
-    video.playbackRate=video.defaultPlaybackRate;
-    get('caption').textContent='Agnes · '+({idle:'Awake',intro:'Hello',click:'Surprised',sleep:'At rest',emote1:'Dancing',emote3:'Dancing',emote2:'All done',emote4:'Hello'})[name];
-    power.textContent=awake?'Rest':'Wake up';
-    power.setAttribute('aria-pressed',String(awake));
-    dance.textContent=name.startsWith('emote')&&video.loop?'Stop':'Dance';
-    run();
-  }
-  function run(){
-    motion.textContent=stopped?'Play':'Pause';
-    if(stopped||document.hidden){video.pause();song.pause();return}
-    video.play().catch(e=>{if(e.name!=='AbortError'){stopped=true;motion.textContent='Play'}});
-    if(clip==='emote1'||clip==='emote3'){
-      song.muted=!music;
-      song.play().catch(e=>{if(e.name!=='AbortError')rest()});
-    }
-  }
-  function rest(){show(awake?'idle':'sleep')}
-  function wake(){stopped=false;awake=true;write(core,'online')}
-  power.onclick=()=>{awake=!awake;write(core,awake?'online':'offline');stopped=false;show(awake?'intro':'sleep')};
-  motion.onclick=()=>{stopped=!stopped;write(effects,stopped?'off':'on');run()};
-  pref.onchange=()=>{if(pref.matches){stopped=true;run()}};
-  get('stage').onclick=()=>{wake();show('click')};
-  dance.onclick=()=>{
-    if(dance.textContent==='Stop'){rest();return}
-    wake();voice.pause();alternate=!alternate;
-    const name=alternate?'emote1':'emote3';
-    song.src='guide_media/agnes/'+name+'.ogg';show(name);
-  };
-  sound.onclick=()=>{
-    music=!music;song.muted=!music;
-    if(music)voice.pause();
-    sound.textContent=music?'Sound on':'Sound off';sound.setAttribute('aria-pressed',String(music));
-  };
-  song.onended=()=>{if(dance.textContent==='Stop')rest()};
-  video.onended=()=>{if(!video.loop)rest()};
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)voice.pause();run()});
-  voice.onplay=()=>{if(dance.textContent==='Stop')rest()};
-  qs.onchange=()=>{
-    get('answer').textContent=qs.selectedOptions[0].dataset.line;
-    voice.src='guide_media/agnes/voice/'+qs.value+'.ogg';
-  };
-  qs.onchange();if(awake&&!stopped)show('intro');else rest();
-  const checks=[...document.querySelectorAll('.steps input')], progress='agnes-guide-steps-7';
-  function mark(user){
-    const n=checks.filter(c=>c.checked).length;
-    get('meter').value=n;
-    get('count').textContent=n===3?'All three done. See you on the desktop!':n+' of 3 complete';
-    if(user){write(progress,checks.map(c=>Number(c.checked)).join(''));if(n===3&&!stopped&&dance.textContent!=='Stop')show('emote2')}
-  }
-  checks.forEach((c,i)=>{c.checked=(read(progress)||'')[i]==='1';c.onchange=()=>mark(true)});
-  mark(false);
-  get('find').oninput=e=>{
-    let count=0;
-    for(const row of document.querySelectorAll('#fixes details')){
-      row.hidden=!row.textContent.toLowerCase().includes(e.target.value.trim().toLowerCase());
-      if(!row.hidden)count++;
-    }
-    get('empty').hidden=!!count;
-  };
-})();
-</script>
+<script src="guide.js"></script>
 </body></html>
