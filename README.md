@@ -11,13 +11,13 @@
 
 I wanted Agnes to hang out on my desktop while I played. Now she can watch a game with me, help me figure out an error, or sit on a cardboard box and draw a cat. If you just installed her, start with the cat.
 
-**[7.1.0 · Follow along](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.0)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
+**[7.1.1 · Follow the cursor, share the chat](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.1)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
 
 ## First five minutes
 
 1. Run **AgnesTachyonSetup.exe**. If you're on the Releases page, that's the only file you need. The app reads `update-manifest.json` itself.
 2. Choose **Agnes, Miku, Rin** or a mix. Open **Intelligence**, pick an AI and run **Check my setup**. You can start with text and set up voice later.
-3. **Middle-click Agnes** outside a full-screen game. Type a message and press <kbd>Enter</kbd>. Middle-click again to close the little chat window.
+3. **Middle-click any character** outside a game. Type a message and press <kbd>Enter</kbd>. Pick a name to switch speakers in the same conversation. Only the person you pick answers. Middle-click them again to close chat.
 
 **Coming from 6.x?** Quit the old copy first. Version 7 installs alongside it. Use **Import previous settings**, review the draft, then **Save changes**. Use **Import key** for each service and **Notebook** for old notes.
 
@@ -25,8 +25,8 @@ I wanted Agnes to hang out on my desktop while I played. Now she can watch a gam
 
 | Try | How it works |
 | :--- | :--- |
-| Follow along | Click a character to follow your cursor. Click again to stop. Drag to move them instead. |
-| A sketch | Ask **“Draw a little cat.”** Watch in **Studio**, say “faster” or “finish it now”, then save a PNG. |
+| Follow along | Click a character to follow your cursor. Move farther away to make them run. Click again to stop. Drag to move them instead. |
+| A sketch | Ask **“Draw a little cat.”** Watch in chat, say “faster” or “finish it now”, then save a PNG in **Studio**. Sketches need a connected AI. |
 | A rewrite | Paste the draft and ask **“Can you make this friendlier without making it longer?”** |
 | Voice chat | Pick a talk key in **Voice & sound**. Hold it while speaking and release to send. |
 | A snack | Open **Characters**, pick a companion and choose **Snack**. |

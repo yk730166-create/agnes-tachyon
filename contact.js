@@ -13,7 +13,7 @@ function display(){
   get('send').textContent=bug?'Copy bug report':'Copy feedback';
   get('result').textContent='';
   get('editor').disabled=false;
-  get('direct').href=get('next').href=legacyReceiver+'?kind='+kind.value+'&surface=guide&version=7.1.0';
+  get('direct').href=get('next').href=legacyReceiver+'?kind='+kind.value+'&surface=guide&version=7.1.1';
 }
 kind.value=new URLSearchParams(location.search).get('kind')==='bug'?'bug':'feedback';
 display();

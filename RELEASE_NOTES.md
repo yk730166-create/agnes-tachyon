@@ -4,6 +4,21 @@
 
 If you're updating from an older build, you can go straight to the latest one. The notes here describe each version **when it shipped**, so older voice models, limits and setup steps may have changed.
 
+## 7.1.1 · Follow the cursor, share the chat
+
+[Required Windows update](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.1) · [Field guide](https://yk730166-create.github.io/agnes-tachyon/)
+
+Click Miku and move your mouse to the other side of the screen. She'll give you a little reaction and run to catch up. I fixed the stop-start walk and the awkward turn back toward you every few steps. This works for Rin and Agnes too.
+
+| Try this | What happens |
+| --- | --- |
+| Middle-click Rin, then pick Miku | Same conversation, different speaker. Only the one you choose replies. |
+| Ask for a drawing | Watch it take shape in chat. Try “faster” or “finish it now”. Each new sketch comes from your connected AI. |
+| Say “echo the beat” | Play a rhythm game. Miku and Rin also have 12 new motions each. |
+| Open Updates | Check quietly at launch, or again every 1, 3, 6, 12 or 24 hours. If you switched checks off, they're still off. |
+
+Optional releases now have a **Later** button. This update is required.
+
 ## 7.1.0 · Follow along
 
 [Required Windows update](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.0) · [Field guide](https://yk730166-create.github.io/agnes-tachyon/)
