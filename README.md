@@ -11,7 +11,7 @@
 
 I wanted Agnes to hang out on my desktop while I played. Now she can watch a game with me, help me figure out an error, or sit on a cardboard box and draw a cat. If you just installed her, start with the cat.
 
-**[7.1.1 · Follow the cursor, share the chat](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.1)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
+**[7.1.1 · Follow the cursor, share the chat (build 1)](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.1.1)** · Windows 10 (1809+, including LTSC 2019 and later) or Windows 11 · 64-bit
 
 ## First five minutes
 

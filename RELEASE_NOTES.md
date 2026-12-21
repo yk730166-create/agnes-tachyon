@@ -4,9 +4,11 @@
 
 If you're updating from an older build, you can go straight to the latest one. The notes here describe each version **when it shipped**, so older voice models, limits and setup steps may have changed.
 
-## 7.1.1 · Follow the cursor, share the chat
+## 7.1.1 · Follow the cursor, share the chat (build 1)
 
-[Required Windows update](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.1) · [Field guide](https://yk730166-create.github.io/agnes-tachyon/)
+[Required Windows update](https://github.com/yk730166-create/agnes-tachyon/releases/tag/v7.1.1.1) · [Field guide](https://yk730166-create.github.io/agnes-tachyon/)
+
+**Already installed 7.1.1?** Get build 1 (7.1.1.1). I accidentally included the older Miku and Rin animation files in the first installer. This one has all the new motions.
 
 Click Miku and move your mouse to the other side of the screen. She'll give you a little reaction and run to catch up. I fixed the stop-start walk and the awkward turn back toward you every few steps. This works for Rin and Agnes too.
 
